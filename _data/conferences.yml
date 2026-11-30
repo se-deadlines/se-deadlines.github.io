@@ -26,13 +26,13 @@
 # ICSEs
 - name: ICSE
   description: International Conference on Software Engineering - Research Track
-  year: 2027
-  link: https://conf.researchr.org/track/icse-2027/icse-2027-research-track
+  year: 2028
+  link: https://conf.researchr.org/track/icse-2028/icse-2028-papers
   deadline: 
-  - "2026-06-30 23:59"
-  date: April 25 - May 1, 2027
-  place: Dublin, Ireland
-  note: Mandatory abstract deadline on June 23 2026.
+  - "2027-07-02 23:59"
+  date: April 29 - May 7, 2028
+  place: Hawaii, USA
+  note: Mandatory abstract deadline on June 24, 2026. Reciprocal reviewing is required, with details in the submission instructions. 
   tags: [CO, RPT, CORE-ASTAR]
    
 - name: ICSE-SEIP
@@ -1470,15 +1470,15 @@
   place: Krakow, Poland
   tags: [CO, RPT, CORE-C]
 
-# ASE 2025
+# ASE 2027
 - name: ASE
   description: International Conference on Automated Software Engineering (ASE) - Research Paper Track
-  year: 2026
-  link: https://conf.researchr.org/track/ase-2026/ase-2026-research-track
+  year: 2027
+  link: https://conf.researchr.org/track/ase-2027/ase-2027-research-track
   deadline: 
-  - "2026-03-26 23:59"
-  date: October 12 - October 16, 2026
-  place: Munich, Germany
+  - "2027-03-10 23:59"
+  date: October 24 – October 28, 2027
+  place: El Paso, Texas, United States
   tags: [CO, RPT, CORE-ASTAR]
 
 - name: ASE-IS
