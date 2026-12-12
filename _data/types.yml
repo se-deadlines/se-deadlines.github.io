@@ -80,6 +80,9 @@
 - name: Posters track
   tag: POS
   type: others
+- name: Competition
+  tag: COMP
+  type: others
 
 # CORE Ranking
 - name: A*

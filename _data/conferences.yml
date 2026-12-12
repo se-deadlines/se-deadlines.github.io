@@ -438,22 +438,23 @@
 
 - name: FSE-IVR
   description: International Conference on the Foundations of Software Engineering - Ideas, Visions and Reflections Track 
-  year: 2026
-  link: https://conf.researchr.org/track/fse-2026/fse-2026-ideas-visions-and-reflections
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-ideas-visions-and-reflections
   deadline: 
-  - "2026-01-22 23:59"
-  date: July 5 - 9, 2026
-  place: Montreal, Canada
+  - "2027-02-12 23:59"
+  date: July 12 - 16, 2027
+  place: Shenzhen, China
   tags: [CO, NIER]
 
 - name: FSE-JF
   description: International Conference on the Foundations of Software Engineering - Journal First Papers 
-  year: 2026
-  link: https://conf.researchr.org/track/fse-2026/fse-2026-journal-first
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-journal-first
   deadline: 
-  - "2026-02-25 23:59"
-  date: July 5 - 9, 2026
-  place: Montreal, Canada
+  - "2027-02-25 23:59"
+  date: July 12 - 16, 2027
+  place: Shenzhen, China
+  note: Papers accepted between December 1, 2025 and February 15, 2027 are eligible.
   tags: [CO, JFT]
 
 - name: FSE-SEE
@@ -466,196 +467,186 @@
   place: Shenzhen, China
   tags: [CO, EDT]
 
-- name: FSE-SRC
-  description: International Conference on the Foundations of Software Engineering - Student Research Competition
-  year: 2026
-  link: https://conf.researchr.org/track/fse-2026/fse-2026-student-research-competition
-  deadline: 
-  - "2026-01-26 23:59"
-  date: July 5 - 9, 2026
-  place: Montreal, Canada
-  tags: [CO, SRC]
-
 - name: FSE-TD
   description: International Conference on the Foundations of Software Engineering - Tool Demonstrations
-  year: 2026
-  link: https://conf.researchr.org/track/fse-2026/fse-2026-demonstrations
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-demonstrations
   deadline:
-  - "2026-01-22 23:59"
-  date: July 5 - 9, 2026
-  place: Montreal, Canada
+  - "2027-01-26 23:59"
+  date: July 12 - 16, 2027
+  place: Shenzhen, China
   tags: [CO, TOT]
 
-- name: FSE-TUT
-  description: International Conference on the Foundations of Software Engineering - Tutorials
-  year: 2026
-  link: https://conf.researchr.org/track/fse-2026/fse-2026-tutorials
-  deadline: 
-  - "2026-01-26 23:59"
-  date: July 5 - 9, 2026
-  place: Montreal, Canada
-  tags: [CO, TTBT]
-
-- name: FaSE4Games
-  description: International Workshop Foundations of Applied Software Engineering for Games
-  year: 2026
-  link: https://fase4games.quest/cfp/
-  deadline: 
-  - "2026-02-25 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
-
-- name: CauSE
-  description: Causal Methods in Software Engineering
+- name: FSE-POS
+  description: International Conference on the Foundations of Software Engineering - Posters
   year: 2027
-  link: https://conf.researchr.org/home/icse-2027/cause-2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-posters
   deadline:
-  - "2026-11-23 23:59"
-  date: May 1, 2027 with ICSE 2027
-  place: Dublin, Ireland
-  tags: [WO]
+  - "2027-02-26 23:59"
+  date: July 12 - 16, 2027
+  place: Shenzhen, China
+  tags: [CO, POS]
 
-- name: LLMTrust
-  description: International Workshop on Software Engineering for and with Trustworthy LLMs
-  year: 2026
-  link: https://llmtrust2026.github.io/
-  deadline: 
-  - "2026-02-12 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
+- name: FSE-COMP
+  description: International Conference on the Foundations of Software Engineering - FSE-AIWare Joint Competition
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-aiware-joint-competition
+  deadline:
+  - "2027-04-02 23:59"
+  date: July 12 - 16, 2027
+  place: Shenzhen, China
+  note: Dates is tentative.
+  tags: [CO, COMP]
+
+- name: AEE
+  description: International Workshop on Agent Engineering Economics (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
+
+- name: AOCI
+  description: International Workshop on Agent-Oriented Compiler Infrastructure (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
+
+- name: ComGovAI
+  description: International Workshop on Software Community Governance in the Age of AI (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
 
 - name: DISE
-  description: International Workshop on Data Intensive Software Engineering
-  year: 2026
-  link: https://seed-vt.github.io/dise/
-  deadline: 
-  - "2026-02-01 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
-
-- name: SE4ES
-  description: International Workshop on Software Engineering for Engineering Simulations, and Simulation Engineering for Engineering Software
-  year: 2026
-  link: https://se4es.uibk.ac.at/
-  deadline: 
-  - "2026-02-12 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
-
-- name: SE4ADS
-  description: International Workshop on Software Engineering for Autonomous Driving Systems
-  year: 2026
-  link: https://sora.ics.uci.edu/se4ads_26/
-  deadline: 
-  - "2026-02-26 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
-
-- name: DevOpsSustain
-  description: International Workshop on DevOps for Sustainability
-  year: 2026
-  link: https://devopssustain.github.io/ws2026/
-  deadline: 
-  - "2026-02-12 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
-
-- name: LLMSC
-  description: International Workshop on Large Language Model Supply Chain Analysis
+  description: International Workshop on Data Intensive Software Engineering (co-located with FSE 2027)
   year: 2027
-  link: https://llmsc.github.io/
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
   deadline:
-  - "2026-11-13 23:59"
-  date: April 25 - May 1, 2027
-  place: Dublin, Ireland
-  tags: [WO]
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
 
-- name: SE4ALL
-  description: International Workshop on Software Engineering and AI for All
+- name: DSE
+  description: International Workshop on Dark Software Engineering (co-located with FSE 2027)
   year: 2027
-  link: https://conf.researchr.org/home/icse-2027/se4all-2027#Call-for-Papers
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
   deadline:
-  - "2026-11-13 23:59"
-  date: May 1, 2027 with ICSE 2027
-  place: Dublin, Ireland
-  tags: [WO]
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
 
-- name: SEEAIT
-  description: International Workshop on Software Engineering for the GenAI Transformation
-  year: 2026
-  link: https://seeait.github.io/
-  deadline: 
-  - "2026-02-12 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
-
-- name: IntersectionalitySE
-  description: Intersectionality and Software Engineering
-  year: 2026
-  link: https://intersectionalitywork.github.io/
-  deadline: 
-  - "2026-02-12 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
-
-- name: ASQAP
-  description: International Workshop on Autonomous System Quality Assurance and Prediction with Digital Twins
-  year: 2026
-  link: https://asqap.github.io/asqap2026/
-  deadline: 
-  - "2026-02-12 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
-
-- name: SEGA
-  description: International Workshop on Software Engineering for Generative Art
-  year: 2026
-  link: https://sega-workshop.github.io/2026/
-  deadline: 
-  - "2026-03-16 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
-
-- name: ResponsibleSE
-  description: Third International Workshop on Responsible Software Engineering
+- name: EQualS
+  description: International Workshop on Embodied AI Quality and Safety (co-located with FSE 2027)
   year: 2027
-  link: https://conf.researchr.org/home/icse-2027/responsiblese-2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
   deadline:
-  - "2026-11-13 23:59"
-  date: April 27, 2027 with ICSE 2027
-  place: Dublin, Ireland
-  tags: [WO]
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
 
+- name: FaSE4Games
+  description: International Workshop on Foundations of Applied Software Engineering for Games (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
 
 - name: HumanAISE
-  description: Workshop on Human-Centered AI for SE
-  year: 2026
-  link: https://humanai4se.github.io/
-  deadline: 
-  - "2026-02-12 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
+  description: Workshop on Human-Centered AI for Software Engineering (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
 
-- name: QSE-NE
-  description: International Workshop on Quantum Software Engineering The Next Evolution
-  year: 2026
-  link: https://sites.google.com/view/qse-ne-fse26/call-for-papers
-  deadline: 
-  - "2026-03-26 23:59"
-  date: July 5 - 9, 2026 co-located with FSE
-  place: Montreal, Canada
-  tags: [WO]
+- name: JAWs
+  description: Journal Ahead Workshop (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
+
+- name: LinkeeOS
+  description: LinkeeOS Symposium on Agent OS (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
+
+- name: NextGen-SPM
+  description: International Workshop on Rethinking Software Processes and Project Management in the Age of Agentic AI (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
+
+- name: RUST
+  description: Reliability and Trustworthiness in Agentic Software Engineering (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
+
+- name: SEAS
+  description: Software Engineering for Agentic Scientific Workflows (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
+
+- name: RISE
+  description: International Workshop on Reliable Intelligent Software Engineering (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
+
+- name: AIOps
+  description: Workshop on Cloud Intelligence / AIOps - AI/ML for Efficient and Manageable Cloud Services (co-located with FSE 2027)
+  year: 2027
+  link: https://conf.researchr.org/track/fse-2027/fse-2027-workshops
+  deadline:
+  - "2027-02-11 23:59"
+  date: July 12 - 13, 2027
+  place: Shenzhen, China
+  tags: [CO, WS]
 
 #PROMISE
 - name: PROMISE
@@ -672,35 +663,43 @@
 #AIware
 - name: AIware
   description: International Conference on AIware - Main Track
-  year: 2026
-  link: https://2026.aiwareconf.org/track/aiware-2026-papers
+  year: 2027
+  link: https://2027.aiwareconf.org/track/aiware-2027-papers
   deadline: 
-  - "2026-02-12 23:59"
-  date: July 6-7, co-hosted with FSE 2026
-  place: Montreal, Canada
+  - "2027-02-26 23:59"
+  date: July 13-14, co-hosted with FSE 2027
+  place: Shenzhen, China
   tags: [CO, RPT, CORE-UNCLASSIFIED]
-
 
 - name: AIware-AXVT
   description: International Conference on AIware - ArXiv Track
-  year: 2026
-  link: https://conf.researchr.org/track/aiware-2026/aiware-2026-arxiv-track
+  year: 2027
+  link: https://2027.aiwareconf.org/track/aiware-2027-arxiv-track
   deadline: 
-  - "2026-03-15 23:59"
-  - "2026-05-15 23:59"
-  date: July 6-7, co-hosted with FSE 2026
-  place: Montreal, Canada
+  - "TBA"
+  date: July 13-14, co-hosted with FSE 2027
+  place: Shenzhen, China
   tags: [CO, LBT]
 
 - name: AIware-BDT
   description: International Conference on AIware - Benchmark & Dataset Track
-  year: 2026
-  link: https://2026.aiwareconf.org/track/aiware-2026-benchmark---dataset-track
+  year: 2027
+  link: https://2027.aiwareconf.org/track/aiware-2027-benchmark---dataset-track
   deadline: 
-  - "2026-03-20 23:59"
-  date: July 6-7, co-hosted with FSE 2026
-  place: Montreal, Canada
+  - "TBA"
+  date: July 13-14, co-hosted with FSE 2027
+  place: Shenzhen, China
   tags: [CO, DB]
+
+- name: AIware-IDT
+  description: International Conference on AIware - Industry Demo Track
+  year: 2027
+  link: https://2027.aiwareconf.org/track/aiware-2027-industry-demo-track
+  deadline: 
+  - "TBA"
+  date: July 13-14, co-hosted with FSE 2027
+  place: Shenzhen, China
+  tags: [CO, TOT]
 
 
 # ESEIW&ESEM
@@ -771,13 +770,13 @@
 # CSEE&T
 - name: CSEE&T
   description: Conference on Software Engineering Education and Training
-  year: 2026
-  link: https://cseet26.techconf.org/
+  year: 2027
+  link: https://cyprusconferences.org/csee-t2027/call-for-papers/
   deadline: 
-  - "2026-02-10 23:59"
-  date: July 20-22, 2026
-  place: Florence, Italy
-  note: Mandatory abstract deadline on February 2026.
+  - "2027-02-26 23:59"
+  date: July 8-9, 2027
+  place: Limassol, Cyprus
+  note: Optional abstract deadline on February 19, 2027.
   tags: [CO, EDT, CORE-C]
 
 #SCORED
@@ -794,89 +793,125 @@
 # ICSMEs
 - name: ICSME
   description: International Conference on Software Maintenance and Evolution - Research Track
-  year: 2026
-  link: https://conf.researchr.org/track/icsme-2026/icsme-2026-papers
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-papers
   deadline: 
-  - "2026-03-06 23:59"
-  date: September 14 - September 18, 2026
-  place: Benevento, Italy
-  note: Abstract deadline on February 27, 2026.
+  - "2027-02-26 23:59"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
+  note: Abstract deadline on February 19, 2027.
   tags: [CO, RPT, CORE-A]
 
 - name: ICSME-NIER
-  description: International Conference on Software Maintenance and Evolution - New Ideas and Emerging Results
-  year: 2026
-  link: https://conf.researchr.org/track/icsme-2026/icsme-2026-nier
+  description: International Conference on Software Maintenance and Evolution - Visions and Emerging Results
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-nier
   deadline: 
-  - "2026-05-16 23:59"
-  date: September 14 - September 18, 2026
-  place: Benevento, Italy
-  note: Abstract deadline on May 11, 2026.
+  - "TBA"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
   tags: [CO, NIER]
-
-- name: ICSME-RENE
-  description: International Conference on Software Maintenance and Evolution - Replication and Negative Results
-  year: 2026
-  link: https://conf.researchr.org/track/icsme-2026/icsme-2026-replication-and-negative-results
-  deadline:
-  - "2026-05-16 23:59"
-  date: September 14 - September 18, 2026
-  place: Benevento, Italy
-  note: Abstract deadline on May 11, 2026.
-  tags: [CO, RENE]
 
 - name: ICSME-RRT
   description: International Conference on Software Maintenance and Evolution - Registered Reports Track
-  year: 2026
-  link: https://conf.researchr.org/track/icsme-2026/icsme-2026-registered-reports
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-registered-reports
   deadline: 
-  - "2026-05-11 23:59"
-  date: September 14 - September 18, 2026
-  place: Benevento, Italy
-  note: Multiple deadlines, see call for papers for details.
+  - "2027-04-28 23:59"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
   tags: [CO, RRT]
 
 - name: ICSME-TDT
-  description: International Conference on Software Maintenance and Evolution - Tool Demonstration and Data Showcase Track
-  year: 2026
-  link: https://conf.researchr.org/track/icsme-2026/icsme-2026-tool-demonstration
+  description: International Conference on Software Maintenance and Evolution - Tool Demonstration Track
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-tool-demonstration
   deadline: 
-  - "2026-05-28 23:59"
-  date: September 14 - September 18, 2026
-  place: Benevento, Italy
-  note: Abstract deadline on May 24, 2026.
-  tags: [CO, TOT, DB]
+  - "TBA"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
+  tags: [CO, TOT]
+
+- name: ICSME-BDT
+  description: International Conference on Software Maintenance and Evolution - Benchmark & Dataset Track
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-benchmark---dataset-track
+  deadline: 
+  - "TBA"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
+  tags: [CO, DB]
 
 - name: ICSME-IT
   description: International Conference on Software Maintenance and Evolution - Industry Track
-  year: 2026
-  link: https://conf.researchr.org/track/icsme-2026/icsme-2026-industry-track
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-industry-track
   deadline: 
-  - "2026-05-15 23:59"
-  date: September 14 - September 18, 2026
-  place: Benevento, Italy
-  note: Abstract deadline on May 8 2026.
+  - "TBA"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
   tags: [CO, IPT]
 
 - name: ICSME-JF
   description: International Conference on Software Maintenance and Evolution - Journal First Track
-  year: 2026
-  link: https://conf.researchr.org/track/icsme-2026/icsme-2026-journal-first
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-journal-first
   deadline: 
-  - "2026-06-06 23:59"
-  date: September 14 - September 18, 2026
-  place: Benevento, Italy
+  - "TBA"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
   tags: [CO, JFT]
 
 - name: ICSME-DS
   description: International Conference on Software Maintenance and Evolution - Doctoral Symposium
-  year: 2026
-  link: https://conf.researchr.org/track/icsme-2026/icsme-2026-doctoral-symposium
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-doctoral-symposium
   deadline: 
-  - "2026-06-03 23:59"
-  date: September 14 - September 18, 2026
-  place: Benevento, Italy
+  - "TBA"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
   tags: [CO, DOS]
+
+- name: ICSME-POS
+  description: International Conference on Software Maintenance and Evolution - Posters
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-posters
+  deadline: 
+  - "2027-05-31 23:59"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
+  tags: [CO, POS]
+
+- name: ICSME-ART
+  description: International Conference on Software Maintenance and Evolution - Artifact Evaluation
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-artifact
+  deadline: 
+  - "TBA"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
+  tags: [CO, ART]
+
+- name: ICSME-TUT
+  description: International Conference on Software Maintenance and Evolution - Tutorials
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-tutorials
+  deadline: 
+  - "TBA"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
+  tags: [CO, TTBT]
+
+- name: ICSME-WS
+  description: International Conference on Software Maintenance and Evolution - Workshop and Panel
+  year: 2027
+  link: https://conf.researchr.org/track/icsme-2027/icsme-2027-workshop-and-panel
+  deadline: 
+  - "2027-01-30 23:59"
+  date: September 7 - September 11, 2027
+  place: Toronto, Canada
+  note: Workshop proposal deadline.
+  tags: [CO, WS]
 
 # ISSTA
 - name: ISSTA
@@ -901,37 +936,60 @@
 
 # SecDev
 - name: SecDev
-  description: Secure Development Conference
-  year: 2026
-  link: https://conf.researchr.org/track/secdev-2026/secdev-2026-papers#Call-for-Papers
-  deadline: 
-  - "2026-01-29 23:59"
-  date: TBD, co-hosted with FSE 2026
-  place: Montreal, Canada
-  tags: [CO, RPT, SPT, TTBT, EXPT, CORE-UNCLASSIFIED]
+  description: Secure Development Conference - Research Track
+  year: 2027
+  link: https://conf.researchr.org/track/secdev-2027/secdev-2027-papers
+  deadline:
+  - "2027-01-29 23:59"
+  date: July 12 - July 13, 2027
+  place: Shenzhen, China
+  note: Co-located with FSE 2027.
+  tags: [CO, RPT, SPT, EXPT, CORE-UNCLASSIFIED]
+
+- name: SecDev-PRA
+  description: Secure Development Conference - Practitioner Track
+  year: 2027
+  link: https://conf.researchr.org/track/secdev-2027/secdev-2027-practitioner-papers
+  deadline:
+  - "2027-02-26 23:59"
+  date: July 12 - July 13, 2027
+  place: Shenzhen, China
+  note: Co-located with FSE 2027. Two-page practitioner papers.
+  tags: [CO, IPT]
+
+- name: SecDev-POS
+  description: Secure Development Conference - Poster Track
+  year: 2027
+  link: https://conf.researchr.org/track/secdev-2027/secdev-2027-posters
+  deadline:
+  - "2027-04-23 23:59"
+  date: July 12 - July 13, 2027
+  place: Shenzhen, China
+  note: Co-located with FSE 2027. Non-archival two-page abstracts.
+  tags: [CO, POS]
 
 # ISSRE
 - name: ISSRE
   description: International Symposium on Software Reliability Engineering - Research Track
-  year: 2026
-  link: https://cyprusconferences.org/issre2026/cfp-research/
-  deadline: 
-  - "2026-04-24 23:59"
-  date: October 20 - 23, 2026
-  place: Limassol, Cyprus
-  note: Mandatory abstract deadline on April 10 2026.
+  year: 2027
+  link: https://conf.researchr.org/track/issre-2027/issre-2027-papers
+  deadline:
+  - "2027-04-16 23:59"
+  date: October 19 - 22, 2027
+  place: Macau, China
+  note: Mandatory abstract deadline on April 9 2027.
   tags: [CO, RPT, CORE-A]
 
-- name: ISSRE-IT
-  description: International Symposium on Software Reliability Engineering - Industry Track
-  year: 2026
-  link: https://cyprusconferences.org/issre2026/cfp-doctoral-symposium/
-  deadline: 
-  - "2026-07-05 23:59"
-  date: October 20 - 23, 2026
-  place: Limassol, Cyprus
-  note: Mandatory abstract deadline on June 28 2026. There are two submission deadlines.
-  tags: [CO, IPT]
+- name: ISSRE-JF
+  description: International Symposium on Software Reliability Engineering - Journal-First Track
+  year: 2027
+  link: https://conf.researchr.org/track/issre-2027/issre-2027-journal-first-track
+  deadline:
+  - "2027-07-20 23:59"
+  date: October 19 - 22, 2027
+  place: Macau, China
+  note: Papers accepted on or after January 1, 2026 are eligible.
+  tags: [CO, JFT]
 
 - name: ISSRE-FA
   description: International Symposium on Software Reliability Engineering - Fast Abstracts
@@ -1022,12 +1080,12 @@
 
 - name: SANER-JFT
   description: International Conference on Software Analysis, Evolution and Reengineering - Journal First Track
-  year: 2026
-  link: https://conf.researchr.org/track/saner-2026/saner-2026-journal-first-track
+  year: 2027
+  link: https://conf.researchr.org/track/saner-2027/saner-2027-journal-first-track
   deadline: 
-  - "2025-12-08 23:59"
-  date: March 17 - 20, 2026
-  place: Limassol, Cyprus
+  - "2026-12-08 23:59"
+  date: March 9 - 12, 2027
+  place: Richmond, Virginia, United States
   tags: [CO, JFT]
 
 - name: SANER-TDT
@@ -1125,23 +1183,23 @@
 
 - name: SEAMS-AT
   description: International Conference on Software Engineering for Adaptive and Self-Managing Systems - Artifact Track
-  year: 2026
-  link: https://conf.researchr.org/track/seams-2026/seams-2026-artifact-track
+  year: 2027
+  link: https://conf.researchr.org/track/seams-2027/seams-2027-artifact-track
   deadline: 
-    - "2025-12-11 23:59"
-  date: April 12 - April 18, 2026 with ICSE 2026
-  place: Rio de Janeiro, Brazil
-  note: Mandatory abstract deadline on December 4 2025.
+    - "2026-12-07 23:59"
+  date: April 26-27, 2027 with ICSE 2027
+  place: Dublin, Ireland
+  note: Mandatory abstract deadline on December 5 2026.
   tags: [CO, ART]
 
 - name: SEAMS-JF
   description: International Conference on Software Engineering for Adaptive and Self-Managing Systems - Journal First Track
-  year: 2026
-  link: https://conf.researchr.org/track/seams-2026/seams-2026-journal-first-track
-  deadline: 
-    - "2025-12-11 23:59"
-  date: April 12 - April 18, 2026 with ICSE 2026
-  place: Rio de Janeiro, Brazil
+  year: 2027
+  link: https://conf.researchr.org/track/seams-2027/seams-2027-journal-first-track
+  deadline:
+    - "2027-01-15 23:59"
+  date: April 26-27, 2027 with ICSE 2027
+  place: Dublin, Ireland
   tags: [CO, JFT]
 
 #MSR
@@ -1323,95 +1381,95 @@
 #REs
 - name: RE-RP
   description: Requirements Engineering - Research Papers
-  year: 2026
-  link: https://conf.researchr.org/track/RE-2026/RE-2026-Research-Papers
+  year: 2027
+  link: https://conf.researchr.org/track/RE-2027/RE-2027-papers
   deadline:
-   - "2026-02-23 23:59"
-  date: August 17 - August 21, 2026
-  place: Montreal, Canada
-  note: Abstract deadline February 16, 2026.
+   - "2027-03-01 23:59"
+  date: August 23 - August 27, 2027
+  place: Milan, Italy
+  note: Abstract deadline February 22, 2027.
   tags: [CO, RPT, CORE-A]
 
 - name: RE-ART
   description: Requirements Engineering - Artifacts
-  year: 2026
-  link: https://conf.researchr.org/track/RE-2026/RE-2026-artifacts
+  year: 2027
+  link: https://conf.researchr.org/track/RE-2027/RE-2027-artifacts
   deadline:
-   - "2026-06-01 23:59"
-  date: August 17 - August 21, 2026
-  place: Montreal, Canada
+   - "2027-06-07 23:59"
+  date: August 23 - August 27, 2027
+  place: Milan, Italy
   tags: [CO, ART]
 
 - name: RE-DS
   description: Requirements Engineering - Doctoral Symposium
-  year: 2026
-  link: https://conf.researchr.org/track/RE-2026/RE-2026-doctoral-symposium
+  year: 2027
+  link: https://conf.researchr.org/track/RE-2027/RE-2027-doctoral-symposium
   deadline:
-   - "2026-05-28 23:59"
-  date: August 17 - August 21, 2026
-  place: Montreal, Canada
+   - "2027-06-03 23:59"
+  date: August 23 - August 27, 2027
+  place: Milan, Italy
   tags: [CO, DOS]
 
 - name: RE-IIP
-  description: Requirements Engineering - Industrial Innovation Papers
-  year: 2026
-  link: https://conf.researchr.org/track/RE-2026/RE-2026-industrial-innovation-papers
+  description: Requirements Engineering - Industry Innovation Track
+  year: 2027
+  link: https://conf.researchr.org/track/RE-2027/RE-2027-industry-innovation-track
   deadline:
-   - "2026-03-20 23:59"
-  date: August 17 - August 21, 2026
-  place: Montreal, Canada
-  note: Abstract deadline March 6, 2026.
+   - "2027-03-19 23:59"
+  date: August 23 - August 27, 2027
+  place: Milan, Italy
+  note: Abstract deadline March 12, 2027.
   tags: [CO, IPT]
 
 - name: RE-JF
   description: Requirements Engineering - Journal-First
-  year: 2026
-  link: https://conf.researchr.org/track/RE-2026/RE-2026-journal-first
+  year: 2027
+  link: https://conf.researchr.org/track/RE-2027/RE-2027-journal-first
   deadline:
-   - "2026-04-13 23:59"
-  date: August 17 - August 21, 2026
-  place: Montreal, Canada
+   - "2027-04-19 23:59"
+  date: August 23 - August 27, 2027
+  place: Milan, Italy
   tags: [CO, JFT]
 
 - name: RE-PTD
   description: Requirements Engineering - Posters and Tool Demos
-  year: 2026
-  link: https://conf.researchr.org/track/RE-2026/RE-2026-posters-and-tool-demos
+  year: 2027
+  link: https://conf.researchr.org/track/RE-2027/RE-2027-posters-and-tool-demos
   deadline:
-   - "2026-05-28 23:59"
-  date: August 17 - August 21, 2026
-  place: Montreal, Canada
+   - "2027-06-03 23:59"
+  date: August 23 - August 27, 2027
+  place: Milan, Italy
   tags: [CO, POS]
 
 - name: RE-ODI
-  description: Requirements Engineering - RE Open Data Initiative
-  year: 2026
-  link: https://conf.researchr.org/track/RE-2026/RE-2026-re-open-data-initiative
+  description: Requirements Engineering - RE Open Dataset Track
+  year: 2027
+  link: https://conf.researchr.org/track/RE-2027/RE-2027-re-open-dataset-track
   deadline:
-   - "2025-12-18 23:59"
-  date: August 17 - August 21, 2026
-  place: Montreal, Canada
+   - "2027-06-07 23:59"
+  date: August 23 - August 27, 2027
+  place: Milan, Italy
   tags: [CO, DB]
 
 - name: RE@Next!
   description: Requirements Engineering - Next!
-  year: 2026
-  link: https://conf.researchr.org/track/RE-2026/RE-2026-re-next--papers
+  year: 2027
+  link: https://conf.researchr.org/track/RE-2027/RE-2027-re-next
   deadline:
-   - "2026-03-20 23:59"
-  date: August 17 - August 21, 2026
-  place: Montreal, Canada
-  note: Abstract deadline March 6, 2026.
+   - "2027-03-19 23:59"
+  date: August 23 - August 27, 2027
+  place: Milan, Italy
+  note: Abstract deadline March 12, 2027.
   tags: [CO, NIER]
 
 - name: RE-TUT
   description: Requirements Engineering - Tutorials
-  year: 2026
-  link: https://conf.researchr.org/track/RE-2026/RE-2026-tutorials
+  year: 2027
+  link: https://conf.researchr.org/track/RE-2027/RE-2027-tutorials
   deadline:
-   - "2026-04-13 23:59"
-  date: August 17 - August 21, 2026
-  place: Montreal, Canada
+   - "2027-04-19 23:59"
+  date: August 23 - August 27, 2027
+  place: Milan, Italy
   tags: [CO, TTBT]
 
 #REFSQ
@@ -1434,9 +1492,10 @@
   year: 2027
   link: https://conf.researchr.org/track/xp-2027/xp-2027-research-papers
   deadline: 
-    - "TBA"
+   - "2027-01-31 23:59"
   date: May 31 - June 3, 2027
   place: Tampere, Finland
+  note: Recommended abstract deadline on Jan 24 2027.
   tags: [CO, RPT, CORE-B]
 
 - name: XP-IP
@@ -1444,7 +1503,7 @@
   year: 2027
   link: https://conf.researchr.org/track/xp-2027/xp-2027-industry---practice
   deadline: 
-    - "TBA"
+   - "2027-01-31 23:59"
   date: May 31 - June 3, 2027
   place: Tampere, Finland
   tags: [CO, IPT]
@@ -1604,13 +1663,13 @@
 
 - name: EASE-SPER
   description: The International Conference on Evaluation and Assessment in Software Engineering (EASE) - Short Papers and Emerging Results
-  year: 2026
-  link: https://conf.researchr.org/track/ease-2026/ease-2026-short-papers-and-emerging-results
+  year: 2027
+  link: https://conf.researchr.org/track/ease-2027/ease-2027-short-papers-and-emerging-results
   deadline:
-   - "2026-03-02 23:59"
-  date: June 9 - June 12, 2026
-  place: Glasgow, United Kingdom
-  note: Abstract deadline on February 23, 2026
+   - "2027-03-01 23:59"
+  date: June 15 - June 18, 2027
+  place: Hanoi, Vietnam
+  note: Abstract deadline on February 22, 2027
   tags: [CO, SPT]
 
 - name: EASE-IP
@@ -1626,22 +1685,22 @@
 
 - name: EASE-PV
   description: The International Conference on Evaluation and Assessment in Software Engineering (EASE) - Posters and Vision
-  year: 2026
-  link: https://conf.researchr.org/track/ease-2026/ease-2026-posters-and-vision
+  year: 2027
+  link: https://conf.researchr.org/track/ease-2027/ease-2027-posters-and-vision
   deadline:
-   - "2026-03-02 23:59"
-  date: June 9 - June 12, 2026
-  place: Glasgow, United Kingdom
+   - "2027-03-16 23:59"
+  date: June 15 - June 18, 2027
+  place: Hanoi, Vietnam
   tags: [CO, POS]
 
 - name: EASE-JF
   description: The International Conference on Evaluation and Assessment in Software Engineering (EASE) - Journal-first
-  year: 2026
-  link: https://conf.researchr.org/track/ease-2026/ease-2026-journal-first
+  year: 2027
+  link: https://conf.researchr.org/track/ease-2027/ease-2027-journal-first
   deadline:
-   - "2026-03-06 23:59"
-  date: June 9 - June 12, 2026
-  place: Glasgow, United Kingdom
+   - "2027-03-06 23:59"
+  date: June 15 - June 18, 2027
+  place: Hanoi, Vietnam
   tags: [CO, JFT]
 
 - name: EASE-DS
@@ -1650,29 +1709,29 @@
   link: https://conf.researchr.org/track/ease-2027/ease-2027-doctoral-symposium
   deadline:
    - "2027-03-08 23:59"
-  date: June 9 - June 12, 2027
+  date: June 15 - June 18, 2027
   place: Hanoi, Vietnam
   tags: [CO, DOS]
 
 - name: EASE-AID
   description: The International Conference on Evaluation and Assessment in Software Engineering (EASE) - AI Models / Data
-  year: 2026
-  link: https://conf.researchr.org/track/ease-2026/ease-2026-ai-models---data
+  year: 2027
+  link: https://conf.researchr.org/track/ease-2027/ease-2027-ai-models---data
   deadline:
-   - "2026-03-02 23:59"
-  date: June 9 - June 12, 2026
-  place: Glasgow, United Kingdom
+   - "2027-03-15 23:59"
+  date: June 15 - June 18, 2027
+  place: Hanoi, Vietnam
   tags: [CO, DB]
 
 - name: EASE-RPT
   description: The International Conference on Evaluation and Assessment in Software Engineering (EASE) - Reproducibility and Negative Results
-  year: 2026
-  link: https://conf.researchr.org/track/ease-2026/ease-2026-reproducibility-and-negative-results
+  year: 2027
+  link: https://conf.researchr.org/track/ease-2027/ease-2027-reproducibility-and-negative-results
   deadline:
-   - "2026-02-23 23:59"
-  date: June 9 - June 12, 2026
-  place: Glasgow, United Kingdom
-  note: Abstract deadline on February 23, 2026
+   - "2027-03-01 23:59"
+  date: June 15 - June 18, 2027
+  place: Hanoi, Vietnam
+  note: Abstract deadline on February 22, 2027
   tags: [CO, RENE]
 
 - name: EASE-TUT
@@ -1680,44 +1739,52 @@
   year: 2027
   link: https://conf.researchr.org/track/ease-2027/ease-2027-tutorial
   deadline:
-   - "2027-03-02 23:59"
-  date: June 9 - June 12, 2027
+   - "2027-03-01 23:59"
+  date: June 15 - June 18, 2027
   place: Hanoi, Vietnam
   tags: [CO, TTBT]
 
 # IST
 
-- name: IST-GSE
-  description: Information and Software Technology - Green Software Evolution
-  year: 2026
-  link: https://www.sciencedirect.com/special-issue/330286/green-software-evolution
+- name: IST-ISA
+  description: Information and Software Technology - Evaluation of Qualitative Aspects of Intelligent Software Assistants
+  year: 2027
+  link: https://www.sciencedirect.com/special-issue/336952/evaluation-of-qualitative-aspects-of-intelligent-software-assistants
   deadline: 
-  - "2026-08-28 23:59"
+  - "2027-01-13 23:59"
+  tags: [JO]
+
+- name: IST-AGENTIC-ARCH
+  description: Information and Software Technology - Innovations in Software Architecture using Agentic AI - Design, Evaluation, and Runtime Solutions
+  year: 2027
+  link: https://www.sciencedirect.com/special-issue/339796/innovations-in-software-architecture-using-agentic-ai-design-evaluation-and-runtime-solutions
+  deadline: 
+  - "2027-03-31 23:59"
   tags: [JO]
 
 # JSS
-- name: JSS-SQA4AI
-  description: Journal of Systems and Software - Software Quality Assurance for Artificial Intelligence
+- name: JSS-AST
+  description: Journal of Systems and Software - Bridging AI, Automation, and Sustainability in Software Testing (AST 2026 Selected Papers)
   year: 2026
-  link: https://www.sciencedirect.com/special-issue/332719/software-quality-assurance-for-artificial-intelligence-the-journal-of-systems-software
+  link: https://www.sciencedirect.com/special-issue/333679/bridging-ai-automation-and-sustainability-in-software-testing-ast-2026-selected-papers
   deadline: 
-  - "2026-08-31 23:59"
+  - "2026-12-15 23:59"
   tags: [JO]
 
 - name: JSS-SAiaDS
   description: Journal of Systems and Software - Software Architecture in a Digital Society
-  year: 2026
+  year: 2027
   link: https://www.sciencedirect.com/special-issue/331752/software-architecture-in-a-digital-society
   deadline: 
   - "2027-01-31 23:59"
   tags: [JO]
 
-- name: JSS-AI-PRSS
-  description: Journal of Systems and Software - AI Techniques for Performance, Reliability, and Sustainability of Modern Software Systems
-  year: 2026
-  link: https://www.sciencedirect.com/special-issue/329342/special-issue-on-ai-techniques-for-performance-reliability-and-sustainability-of-modern-software-systems
+- name: JSS-RTASE
+  description: Journal of Systems and Software - Reliable and Trustworthy Automated Software Engineering
+  year: 2027
+  link: https://www.sciencedirect.com/special-issue/337660/special-issue-on-reliable-and-trustworthy-automated-software-engineering
   deadline: 
-  - "2027-09-30 23:59"
+  - "2027-05-31 23:59"
   tags: [JO]
 
 
@@ -1735,20 +1802,12 @@
 
 # ESE
 
-- name: ESEM-AGENTIC-SE
-  description: Empirical Software Engineering - Agentic Software Engineering The Rise of AI Teammates
-  year: 2026
-  link: https://emsejournal.github.io/special_issues/2026_SI_Agentic_SE.html
-  deadline:
-  - "2026-09-28 23:59"
-  tags: [JO]
-
 - name: ESEM-SECUTE
   description: Empirical Software Engineering - Software Security Testing
-  year: 2026
+  year: 2027
   link: https://emsejournal.github.io/special_issues/2026_SI_SECUTE.html
   deadline:
-  - "2026-11-30 23:59"
+  - "2027-02-28 23:59"
   tags: [JO]
 
 - name: ESEM-PROMPT-SE
@@ -1764,7 +1823,7 @@
   year: 2027
   link: https://emsejournal.github.io/special_issues/2026_SI_HumanAISE_SEEAIT.html
   deadline:
-  - "2027-01-01 23:59"
+  - "2027-01-31 23:59"
   tags: [JO]
 
 # -------
