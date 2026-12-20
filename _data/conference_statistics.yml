@@ -520,8 +520,3 @@ ISSTA:
     acceptance_rate: "19.5%"
     source: https://conf.researchr.org/home/issta-2025
     note: "107 of 550; single research track"
-  - year: 2026
-    submissions: 550
-    accepted: 107
-    acceptance_rate: "19.5%"
-    source: https://conf.researchr.org/home/issta-2025
